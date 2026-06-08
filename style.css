@@ -1,0 +1,37 @@
+.contenedor {
+  
+  width: 250px;
+  height: auto;
+  border: solid black 3px;
+  border-radius: 17px;
+  padding: 5px 10px 15px 8px;
+  background-color: #eee;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+  font-family: 'Cinzel', serif;
+  font-size: 15px;
+  background: radial-gradient(circle, 
+  purple 20%, black 130%);
+  
+  
+}
+  
+
+
+.centro {
+  text-align:center;
+}
+body {
+  
+  background-color: purple;
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  height: 100vh;          
+  margin: 0;
+  background: radial-gradient(circle, 
+    purple 20%, 
+    black 120%
+  );
+}
+
+
